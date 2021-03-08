@@ -26,3 +26,20 @@
 * 추천된 음식점을 대표하는 키워드와 상호명, 주소, 연락처 등의 정보가 제공된다.
 
 ## 추진일정
+![추진일정](https://user-images.githubusercontent.com/71132966/110261871-30f4d980-7ff5-11eb-809d-2bd58eb98902.png)
+
+## 참고자료
+1. Airflow
+* [https://airflow.apache.org/docs/apache-airflow/stable/tutorial.html](https://airflow.apache.org/docs/apache-airflow/stable/tutorial.html)
+2. 단어 임베딩(Word Embedding)
+* [https://www.aclweb.org/anthology/P14-1146.pdf](https://www.aclweb.org/anthology/P14-1146.pdf)
+* [https://www.aclweb.org/anthology/N15-1104.pdf](https://www.aclweb.org/anthology/N15-1104.pdf)
+
+3. Attention Mechanism
+* [https://arxiv.org/pdf/1706.03762.pdf](https://arxiv.org/pdf/1706.03762.pdf)
+4. BERT
+* [https://arxiv.org/pdf/1810.04805.pdf](https://arxiv.org/pdf/1810.04805.pdf)
+* [https://github.com/codertimo/BERT-pytorch](https://github.com/codertimo/BERT-pytorch)
+* [https://arxiv.org/pdf/1903.10318.pdf](https://arxiv.org/pdf/1903.10318.pdf)
+5. GPT3
+* [https://arxiv.org/pdf/2005.14165.pdf](https://arxiv.org/pdf/2005.14165.pdf)
